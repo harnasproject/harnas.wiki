@@ -1,0 +1,1 @@
+All possible local settings for Harnaś instance with description.
